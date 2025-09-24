@@ -1,0 +1,8 @@
+requests
+PyGithub
+slack_sdk
+openai
+python-dotenv
+GitPython
+pytest
+pytest-mock
